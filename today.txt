@@ -1,12 +1,13 @@
-DATE: 28-Nov
-MP: 0     BBVA: 1000     SOFT: 0     CASH: 825
+DATE: 30-Nov
+MP: 0     BBVA: 2430     SOFT: 0     CASH: 2320
 TRANSFER-TO-ME: 0     TRANSFER-TO-BANK: 0
 BBVA COMMISSION: 1.9%
 SOFT COMMISSION: 0
-NO-BILL: Sams club 2110, Carne 536, Vegetables 1586
-PAID BY ME:
-SALARY: Duvi 1750, Rodrigo 800, Jhon 3750
+NO-BILL: Oxxo Arroz 130, Agua Natural 42, Guimar 482, Molino 102, Chedraui 210
+PAID BY ME: Pollo 1119
+SALARY: NA
 NOTE: NA
+
 
 
 ------------------------------------------------------------------
