@@ -1,13 +1,12 @@
-DATE: 30-Nov
-MP: 0     BBVA: 2430     SOFT: 0     CASH: 2320
-TRANSFER-TO-ME: 0     TRANSFER-TO-BANK: 0
+DATE: 01-Dec
+MP: 980     BBVA: 0     SOFT: 0     CASH: 2285
+TRANSFER-TO-ME: 1260     TRANSFER-TO-BANK: 0
 BBVA COMMISSION: 1.9%
 SOFT COMMISSION: 0
-NO-BILL: Oxxo Arroz 130, Agua Natural 42, Guimar 482, Molino 102, Chedraui 210
-PAID BY ME: Pollo 1119
+NO-BILL:
+PAID BY ME: Vegetables 136, Carne 468
 SALARY: NA
 NOTE: NA
-
 
 
 ------------------------------------------------------------------
