@@ -1,12 +1,13 @@
-DATE: 02-Dec
-MP: 2150     BBVA: 0     SOFT: 0     CASH: 2825
-TRANSFER-TO-ME: 660     TRANSFER-TO-BANK: 0
+DATE: 03-Dec
+MP: 1440     BBVA: 0     SOFT: 0     CASH: 1380
+TRANSFER-TO-ME: 0     TRANSFER-TO-BANK: 0
 BBVA COMMISSION: 1.9%
 SOFT COMMISSION: 0
-NO-BILL: Chedraui 75, Avia 300, Queso Panela 592
-PAID BY ME: Pollo 763
+NO-BILL: Chedraui 172, Carne 653, Jamon 177, Pescado 319, Oxxo Arroz 174
+PAID BY ME:
 SALARY: NA
 NOTE: NA
+
 
 ------------------------------------------------------------------
 HOW TO FILL THIS IN  (delete nothing - just leave a line at 0/blank)
