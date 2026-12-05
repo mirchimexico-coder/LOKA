@@ -1,13 +1,12 @@
 DATE: 04-Dec
-MP: 1080     BBVA: 0     SOFT: 0     CASH: 1075
-TRANSFER-TO-ME: 120     TRANSFER-TO-BANK: 0
+MP: 0     BBVA: 0     SOFT: 0     CASH: 0
+TRANSFER-TO-ME: 0     TRANSFER-TO-BANK: 0
 BBVA COMMISSION: 1.9%
 SOFT COMMISSION: 0
-NO-BILL: Vegetables 385, Papas 63, Carne 744, Pollo 593, Carne Hamburguesa 760, 3B 903 
-PAID BY ME: Pollo 249, Electricity Bill 7359
-SALARY: NA
-NOTE: NA
-
+NO-BILL: Rent 19067
+PAID BY ME: 
+SALARY: 
+NOTE: 
 
 ------------------------------------------------------------------
 HOW TO FILL THIS IN  (delete nothing - just leave a line at 0/blank)
