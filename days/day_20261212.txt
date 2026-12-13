@@ -1,13 +1,13 @@
-DATE: 07-Dec
-MP: 2815     BBVA: 0     SOFT: 0     CASH: 1195
+DATE: 08-Dec
+MP: 1895     BBVA: 0     SOFT: 0     CASH: 1830
 TRANSFER-TO-ME: 0     TRANSFER-TO-BANK: 0
 BBVA COMMISSION: 1.9%
 SOFT COMMISSION: 0
-NO-BILL:Pan 747, hielo 100, chedraui 165.46
+NO-BILL:pollo 770, Queso 592, chedraui 57.39
 PAID BY ME:
 SALARY: NA
 NOTE: NA
- 
+
 
 ------------------------------------------------------------------
 HOW TO FILL THIS IN  (delete nothing - just leave a line at 0/blank)
