@@ -1,9 +1,9 @@
-DATE: 18-Dec
-MP: 2675    BBVA: 0     SOFT: 0     CASH: 855
+DATE: 19-Dec
+MP: 1803     BBVA: 0     SOFT: 0     CASH: 3980
 TRANSFER-TO-ME: 0     TRANSFER-TO-BANK: 0
 BBVA COMMISSION: 1.9%
 SOFT COMMISSION: 0
-NO-BILL:Tax 4523, internet bill 349,carne 264, Frozen Vegetables and cheese 209.38
+NO-BILL:Duvi 1700, Rodrigo 1650, Jhon 3750, Chedueai 466
 PAID BY ME:
 SALARY: NA
 NOTE: NA
