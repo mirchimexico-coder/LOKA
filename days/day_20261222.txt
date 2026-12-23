@@ -1,9 +1,9 @@
-DATE: 21-Dec
-MP: 1530    BBVA: 0     SOFT: 0     CASH: 2120
+DATE: 22-Dec
+MP: 1695    BBVA: 0     SOFT: 0     CASH: 3380
 TRANSFER-TO-ME: 0     TRANSFER-TO-BANK: 0
 BBVA COMMISSION: 1.9%
 SOFT COMMISSION: 0
-NO-BILL:Vendor 30,Chedurai 83, Vegetables 1850
+NO-BILL:Pollo 877, Queso 571, rice and sugar 133, carne 411
 PAID BY ME:
 SALARY: NA
 NOTE: NA
